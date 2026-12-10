@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saffron Street — Modern Culinary &amp; Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">SAFFRON <span>STREET</span></a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Primary Navigation">
+        <a href="#story">Our Story</a>
+        <a href="#menu">Signature Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#reserve" class="btn btn-sm btn-primary">Reserve Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80"
+        alt="Warm cinematic ambiance inside Saffron Street fine dining restaurant"
+        class="hero-bg"
+      />
+      <div class="container hero-content">
+        <span class="badge">Sample Demo Project • Fine Dining &amp; Culinary Concept</span>
+        <h1>WHERE HERITAGE SPICE MEETS <span>MODERN CRAFT</span></h1>
+        <p>
+          Slow-simmered saffron infusions, fire-roasted signatures, and an intimate evening atmosphere crafted for unforgettable dining moments.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#reserve" class="btn btn-ghost">Book a Table</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>4.9 ★</strong>
+            <span>Guest Dining Rating</span>
+          </div>
+          <div class="stat">
+            <strong>Chef's Table</strong>
+            <span>Seasonal Tasting Courses</span>
+          </div>
+          <div class="stat">
+            <strong>Open Daily</strong>
+            <span>5:00 PM – 11:30 PM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section section-alt">
+      <div class="container story-grid">
+        <div class="story-media">
+          <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=80"
+            alt="Artfully plated gourmet dish served at Saffron Street"
+          />
+        </div>
+        <div>
+          <span class="eyebrow">Our Culinary Philosophy</span>
+          <h2>Crafted With Patience, Served With Warmth</h2>
+          <p class="lead-text">
+            At Saffron Street, every plate tells a story of hand-toasted spices, fresh local harvests, and contemporary presentation.
+          </p>
+          <p class="body-text">
+            Our kitchen pairs time-honored recipes with refined open-flame techniques, creating rich aromas and balanced textures in a calm, candle-lit setting.
+          </p>
+          <div class="story-highlights">
+            <div>
+              <strong>Hand-Selected Saffron</strong>
+              <span>Pure threads steeped fresh for every evening service.</span>
+            </div>
+            <div>
+              <strong>Artisan Plating</strong>
+              <span>Thoughtful presentation designed for memorable gatherings.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Signature Menu</span>
+          <h2>Curated Evening Selections</h2>
+          <p>Filter through our kitchen's signature starters, fire-grilled mains, and saffron-infused desserts.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Menu Categories">
+          <button class="filter-btn active" data-category="all">All Dishes</button>
+          <button class="filter-btn" data-category="starters">Starters</button>
+          <button class="filter-btn" data-category="mains">Mains</button>
+          <button class="filter-btn" data-category="desserts">Desserts</button>
+        </div>
+
+        <div class="grid-3" id="menu-grid">
+          <article class="card menu-item" data-category="starters">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80"
+                alt="Chargrilled spiced skewers served with herb glaze"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">Starter</span>
+                <span class="price-tag">$16</span>
+              </div>
+              <h3>Smoked Saffron Skewers</h3>
+              <p>Chargrilled tender bites glazed with wildflower honey, toasted cumin, and citrus herb emulsion.</p>
+            </div>
+          </article>
+
+          <article class="card menu-item" data-category="mains">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=1000&q=80"
+                alt="Aromatic saffron rice and slow-braised specialty dish"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">Main Course</span>
+                <span class="price-tag">$32</span>
+              </div>
+              <h3>Royal Saffron Dum Biryani</h3>
+              <p>Aged basmati layered with caramelized shallots, roasted nuts, and slow-braised aromatic spices.</p>
+            </div>
+          </article>
+
+          <article class="card menu-item" data-category="mains">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1000&q=80"
+                alt="Fire-seared steak platter with roasted vegetables"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">Main Course</span>
+                <span class="price-tag">$38</span>
+              </div>
+              <h3>Ember-Seared Pepper Filet</h3>
+              <p>Prime cut seared over hardwood embers, finished with roasted garlic butter and charred baby vegetables.</p>
+            </div>
+          </article>
+
+          <article class="card menu-item" data-category="starters">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=80"
+                alt="Golden crispy appetizer platter with dipping sauces"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">Starter</span>
+                <span class="price-tag">$14</span>
+              </div>
+              <h3>Crisp Lotus &amp; Tamarind Chaat</h3>
+              <p>Delicate golden crisps layered with whipped yogurt, pomegranate jewels, and sweet-tangy tamarind reduction.</p>
+            </div>
+          </article>
+
+          <article class="card menu-item" data-category="desserts">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1000&q=80"
+                alt="Luxury saffron pistachio dessert plated with gold leaf"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">Dessert</span>
+                <span class="price-tag">$13</span>
+              </div>
+              <h3>Saffron Pistachio Panna Cotta</h3>
+              <p>Velvety cream infused with Kashmiri saffron strands, topped with crushed roasted pistachios and rose syrup.</p>
+            </div>
+          </article>
+
+          <article class="card menu-item" data-category="desserts">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=80"
+                alt="Dark chocolate molten tart served warm"
+              />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tag">Dessert</span>
+                <span class="price-tag">$15</span>
+              </div>
+              <h3>Cardamom Dark Chocolate Tart</h3>
+              <p>Rich 70% dark chocolate ganache scented with green cardamom pods and served with vanilla bean gelato.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">The Experience</span>
+          <h2>Designed For Intimate Dinners &amp; Celebrations</h2>
+          <p>Every detail—from warm lighting to attentive table service—is tailored for effortless hospitality.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-box">
+            <h3>Candle-Lit Dining Room</h3>
+            <p>Soft acoustic balance and warm architectural lighting that keep conversations relaxed and personal.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Private Lounge Seating</h3>
+            <p>Dedicated booth and family-style tables ideal for anniversaries, business dinners, and weekend nights out.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Zero-Proof Botanical Bar</h3>
+            <p>House-crafted saffron coolers, smoked citrus spritzes, and spiced herbal infusions mixed to order.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="section cta-banner">
+      <div class="container cta-grid">
+        <div>
+          <span class="eyebrow">Table Reservations</span>
+          <h2>Reserve Your Evening At Saffron Street</h2>
+          <p>
+            Interactive reservation preview built with HTML, CSS &amp; JavaScript to showcase smooth hospitality booking UX.
+          </p>
+          <div class="contact-details">
+            <p><strong>Location:</strong> 24 Heritage Boulevard, Downtown District</p>
+            <p><strong>Hours:</strong> Mon – Sun, 5:00 PM – 11:30 PM</p>
+          </div>
+        </div>
+
+        <form id="reservation-form" class="reserve-form">
+          <input type="text" name="guestName" placeholder="Guest Full Name" required />
+          <div class="form-row">
+            <input type="date" name="date" required />
+            <select name="guests">
+              <option value="2 Guests">2 Guests</option>
+              <option value="4 Guests">4 Guests</option>
+              <option value="6 Guests">6 Guests</option>
+              <option value="Private Table (8+)">Private Table (8+)</option>
+            </select>
+          </div>
+          <select name="time">
+            <option value="7:00 PM">7:00 PM — Early Dinner</option>
+            <option value="8:30 PM">8:30 PM — Prime Evening</option>
+            <option value="9:45 PM">9:45 PM — Late Seating</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Confirm Demo Reservation</button>
+          <p id="reserve-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>SAFFRON STREET</strong> — Demo portfolio showcase website for a fine dining &amp; restaurant concept.</p>
+      <p class="footer-note">Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
